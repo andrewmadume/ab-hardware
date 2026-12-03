@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /ab-hardware/
+Sitemap: https://andrewmadume.github.io/ab-hardware/sitemap.xml
